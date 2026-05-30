@@ -6,7 +6,7 @@ ASTR154 research project. Predicts effective temperature (Teff) and surface grav
 
 | Notebook | Role |
 |---|---|
-| `LAMOST_cross_Gaia.ipynb` | Cross-match LAMOST photometry with Gaia DR3 and the LAMOST VAC; outputs one CSV per spectral type group |
-| `outlier_filtering_{F,G,K,M}.ipynb` | Sigma-clip outlier removal per spectral type group (per-color, per Teff bin) |
-| `consolidated_color_teff_analysis.ipynb` | Compute 171 pairwise color indices across all groups; exploratory color–Teff visualizations |
-| `stellar_teff_ann_cpu_171_features.ipynb` | ANN trained on 171 color indices — best-performing model (variants: `_pca`, `_narrow`, `_with_aug`) |
+| `LAMOST_cross_Gaia.ipynb` | Cross match LAMOST photometry with Gaia DR3 and the LAMOST VAC; outputs one crossmatched CSV per spectral type group |
+| `outlier_filtering_K.ipynb` | Sigma-clip outlier removal per spectral type group (per-color, per Teff bin), only K's shows up for cleanliness |
+| `consolidated_color_teff_analysis.ipynb` | Compute 171 pairwise color indices across all groups, with color–Teff visualizations for sanity check |
+| `stellar_teff_ann_cpu_171_features.ipynb` | ANN trained on 171 color indices, which is the best-performing model (variants: `_pca`, `_narrow`, `_with_aug`) |
